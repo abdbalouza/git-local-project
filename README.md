@@ -1,2 +1,2 @@
-# Smile Every Thing commes to you at the rigt time 
+# Smile Every Thing commes to you at the right time 
 ## BE optimistic
